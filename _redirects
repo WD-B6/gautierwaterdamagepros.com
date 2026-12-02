@@ -1,0 +1,2 @@
+# Cloudflare Pages resolves clean URLs and directory index files natively.
+# No rules needed. Add cross-domain redirects here only if required.
